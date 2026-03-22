@@ -1,0 +1,29 @@
+# Web Framework & Server
+fastapi
+uvicorn
+websockets
+
+# Data Processing & ML
+torch
+xgboost
+scikit-learn
+numpy
+pandas
+
+# Stream Processing
+pyflink
+confluent-kafka
+
+# Databases & Caching
+redis
+psycopg2-binary
+SQLAlchemy
+
+# Data Sources
+finance-datareader
+pykrx
+yfinance
+
+# Testing
+pytest
+pytest-asyncio

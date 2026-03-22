@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: 'fastapi-backend'
+    static_configs:
+      - targets: ['host.docker.internal:8000']
+        
+  - job_name: 'flink-cluster'
+    static_configs:
+      - targets: ['host.docker.internal:8082']
+        
+  - job_name: 'kafka-brokers'
+    static_configs:
+      - targets: ['host.docker.internal:9092']
