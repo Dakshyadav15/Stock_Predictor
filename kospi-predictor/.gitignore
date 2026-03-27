@@ -165,3 +165,11 @@ logs/
 *.pth
 *.h5
 *.model
+
+# Streamlit
+.streamlit/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
